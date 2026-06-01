@@ -1,0 +1,11 @@
+[project]
+name = "snipeit-asset-checkout-accessories"
+version = "0.1.0"
+description = "A command-line TUI application to continuously check out accessory assets to a main asset in Snipe-IT."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.32.3",
+    "python-dotenv>=1.0.1",
+    "rich>=13.0.0",
+]
